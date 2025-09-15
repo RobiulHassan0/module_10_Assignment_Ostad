@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Email Template</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --secondary: #6610f2;
+      --background: #f0f2f5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--background);
+      font-family: 'Poppins', sans-serif;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .email-container {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+    }
+
+    .email-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .email-header h1 {
+      font-size: 28px;
+      margin-bottom: 0;
+      animation: bounce 1s ease;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .email-body {
+      padding: 30px;
+      font-size: 16px;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .email-body h2 {
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+
+    .email-body p {
+      margin-bottom: 15px;
+    }
+
+    .email-body .button {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #fff !important;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+
+    .email-body .button:hover {
+      background-color: #0b5ed7;
+    }
+
+    .email-footer {
+      background-color: #f9f9f9;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #0d6efd;
+    }
+
+    .email-footer a {
+      color: #0d6efd;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    /* ----------------- Responsive Design ------------------ */
+
+    /* 1. Extra small devices (phones, 600px and down) */
+    @media (max-width: 600px) {
+      .email-container {
+        margin: 20px 10px;
+        border-radius: 8px;
+      }
+
+      .email-header h1 {
+        font-size: 22px;
+      }
+
+      .email-body {
+        padding: 20px;
+        font-size: 15px;
+      }
+
+      .email-body .button {
+        display: block;
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    /* 2. Small devices (600px and up) */
+    @media (min-width: 600px) {
+      .email-body {
+        font-size: 16px;
+      }
+    }
+
+    /* 3. Medium devices (768px and up) */
+    @media (min-width: 768px) {
+      .email-container {
+        max-width: 650px;
+      }
+
+      .email-header h1 {
+        font-size: 26px;
+      }
+    }
+
+    /* 4. Large devices (992px and up) */
+    @media (min-width: 992px) {
+      .email-container {
+        max-width: 750px;
+      }
+
+      .email-body {
+        padding: 35px;
+      }
+    }
+
+    /* 5. Extra large devices (1200px and up) */
+    @media (min-width: 1200px) {
+      .email-container {
+        max-width: 800px;
+      }
+
+      .email-header h1 {
+        font-size: 32px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="email-container">
+    <!-- Header -->
+    <div class="email-header">
+      <h1>📢 Monthly Newsletter</h1>
+    </div>
+
+    <!-- Body -->
+    <div class="email-body">
+      <h2>Hello John Doe,</h2>
+      <p>We are excited to share the newest updates, offers, and content just for you.</p>
+      <p>Click the button below to discover what's new and stay ahead!</p>
+      <a href="#" class="button">Explore Now</a>
+      <p>Thanks for staying with us. You're awesome!</p>
+      <p>Best regards,<br><strong>Team Company</strong></p>
+    </div>
+
+    <!-- Footer -->
+    <div class="email-footer">
+      <p>Company Name, 123 Street, City, Country</p>
+      <p>
+        <a href="#">Unsubscribe</a> |
+        <a href="#">Contact Support</a>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
